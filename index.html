@@ -24,7 +24,7 @@ html,body{margin:0;background:#fff;color:#0F172A}body{font-family:'Zen Kaku Goth
 @supports (animation-timeline:view()){.rv{animation:fade linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
 .btn{transition:background .2s,color .2s,transform .2s}.btn:hover{background:#0EA5E9!important;color:#fff!important}.btn:active{transform:scale(.98)}
 .card{transition:transform .3s cubic-bezier(.22,1,.36,1)}.card:hover{transform:translateY(-6px)}
-@media (max-width:860px){.navlinks{display:none!important}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.split{grid-template-columns:minmax(0,1fr)!important}.row{grid-template-columns:minmax(0,1fr)!important;gap:2px!important}.qa{grid-template-columns:minmax(0,1fr)!important}.scene{aspect-ratio:4/3!important}.vert{display:none!important}}
+@media (max-width:860px){.navlinks{display:none!important}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.split{grid-template-columns:minmax(0,1fr)!important}.row{grid-template-columns:minmax(0,1fr)!important;gap:2px!important}.qa{grid-template-columns:minmax(0,1fr)!important}.scene{aspect-ratio:4/3!important}.vert{display:none!important}.scene{overflow:visible!important;clip-path:none!important}.tags{position:static!important;margin-top:0}}
 @media (max-width:520px){.co{display:none!important}.grid4{grid-template-columns:minmax(0,1fr)!important}}
 @media (prefers-reduced-motion:reduce){.up,.wipe,.fade,.rv,.cw,.cb1,.cb2,.strike,.shine{animation:none!important}.shine{display:none}.strike{opacity:.45}.strike::after{animation:none!important;transform:scaleX(1)}}
 </style>
@@ -103,7 +103,7 @@ html,body{margin:0;background:#fff;color:#0F172A}body{font-family:'Zen Kaku Goth
 <g><circle cx="284" cy="150" r="22" fill="#1E293B"></circle><circle cx="284" cy="150" r="10" fill="#E2E8F0"></circle><g stroke="#94A3B8" stroke-width="3"><animateTransform attributeName="transform" type="rotate" from="0 284 150" to="360 284 150" dur=".7s" repeatCount="indefinite"></animateTransform><path d="M284 141V159M275 150H293"></path></g></g>
 </g>
 </svg>
-<div style="position: absolute; left: 0; bottom: 0; display: flex; flex-wrap: wrap">
+<div class="tags" style="position: absolute; left: 0; bottom: 0; display: flex; flex-wrap: wrap">
 <span style="padding: 10px 18px; background: #0F172A; color: #fff; font-weight: 700; font-size: 14px">日給1万7000円〜</span>
 <span style="padding: 10px 18px; background: #fff; color: #0F172A; font-weight: 700; font-size: 14px">週2日〜シフト相談OK</span>
 </div>
